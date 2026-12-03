@@ -20,6 +20,24 @@ Häuser und Portale liegen im Repository [grafik](https://github.com/lirakp/graf
 und Minotaurus (B) liegen in [grafik/Monster](https://github.com/lirakp/grafik/tree/main/Monster). Sie wurden
 hier nicht noch einmal abgelegt, weil sich beide Repositories den Speicher für große Dateien teilen.
 
+### Rang A, S und SS (Bosse)
+
+24 Bosse und Elite-Gegner, deren Lebensraum im Bestiarium ein Dungeon ist. Die Ordner sind `Rang_A`, `Rang_S`
+und `Rang_SS`. Diese Modelle sind feiner aufgelöst: 70 000 Dreiecke bei A, 90 000 bei S und SS.
+
+![Dungeon-Bosse](Monster/_Uebersicht_Dungeon_Monster_A_S_SS.png)
+
+| Rang | Physisch | Dorn | Erinnerung | Blut |
+| --- | --- | --- | --- | --- |
+| A | Minotaurenfürst, Chimärenkönig, Klingenwolf, Phasenbestie, Mimikkönig, Flammenschädel, Seelenfresser | (Dornentitan in grafik) | Großes Klageweib, Erinnerungsweber, Spiegelbestie | (Blutfürst in grafik) |
+| S | Schattenschleim, Seelenernter, Klingensturm | Dornenkoloss | Erinnerungsfürst, Spiegelfürst | Blutkönig |
+| SS | Nachtfrostdrache, Schattenschleim-Mutter, Urschleim | Dornenwyrm | Erinnerungsschlund, Spiegelgott | Blutflut |
+
+Mit Gerüst und Bewegungen: Großes Klageweib, Minotaurenfürst, Erinnerungsweber, Seelenfresser, Dornenkoloss,
+Blutkönig, Erinnerungsfürst, Spiegelfürst, Seelenernter und Spiegelgott. Die Bosse bekommen zusätzlich
+Sprungangriff, Bodenschlag oder Zauber. Drachen, Wyrm, Schleime und Kreaturen ohne Beine sind feste Modelle.
+Die Beschreibungen stehen in `dungeon_monster_liste_ass.py`.
+
 ### Zwei Arten von Monstern
 
 - **Zweibeiner mit Gerüst** (Pilzling, Moosling, Geister, Wichte, Skelett-Bogenschütze, Leere Rüstung, Sporenträger,
