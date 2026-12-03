@@ -19,11 +19,12 @@ MONSTER = [
     ("D", "Moorgrund_Moorkroete", "bog toad, large warty toad covered in toxic green slime, dark swamp mottled skin, bulging eyes", "dark green-brown warty skin, slime", 0, [], False),
     ("D", "Galgenhuegel_Aaskraehe", "carrion crow, large ragged black crow with tattered feathers, pale eyes, sharp beak stained with blood, wings half spread", "black ragged feathers", 0, [], False),
     ("D", "Nebelhain_Irrlicht", "will-o-wisp, floating ghostly orb of pale blue-green light with a faint skull-like face inside, wisps of mist trailing", "pale blue-green glow, mist", 0, [], False),
-    ("D", "Rotsand_Glutskorpion", "ember scorpion, large desert scorpion with a dark red carapace glowing like embers in its cracks, venomous stinger", "dark red carapace, orange glowing cracks", 0, [], False),
-    ("D", "Rotsand_Duenenechse", "dune lizard, fast slender desert lizard, sand-colored scales with red stripes, long tail, frill around neck", "sand and red scales", 0, [], False),
+
+    ("D", "Rotsand_Duenenechse", "dune lizard, quadruped desert monitor lizard walking on all four legs, low horizontal body close to the ground, long whip tail, head forward, spiny frill around the neck, sand-colored scales with red stripes, animal not humanoid", "sand and red scales", 0, [], False),
     ("D", "Doerfer_Raeudenhund", "mangy rabid dog, emaciated feral dog with patchy fur, foam at the mouth, visible ribs, bared teeth", "patchy grey-brown fur, sores", 0, [], False),
     ("D", "Eichenmark_Stumpfbeisser", "stump biter, monster disguised as an old mossy tree stump with a huge hidden toothed maw, root legs", "dark rotten wood, moss, teeth", 0, [], False),
     ("D", "Felder_Kuerbisgeist", "pumpkin ghost, floating rotten carved pumpkin head with glowing orange eyes and mouth, tattered ghostly cloth and vines hanging below", "rotten orange pumpkin, glow, grey cloth", 0, [], False),
+    ("D", "Rotsand_Glutskorpion", "giant ember scorpion standing tall on eight long segmented legs, body raised high off the ground, large pincers held forward, long segmented tail curled up high over its back with a big venom stinger, dark red armored carapace with glowing orange ember cracks, clear readable silhouette", "dark red carapace, orange glowing cracks", 0, [], False),
     # ---------------- Rang C
     ("C", "Grenzland_Ork_Pluenderer", "orc raider, muscular grey-green orc with tusks, mismatched looted armor pieces, fur cloak, war paint, scars", "grey-green skin, rusty armor, fur", 2.0, W, True),
     ("C", "Moorgrund_Sumpfvettel", "swamp hag, hunched old witch with long tangled hair full of moss, rotten rags, very long fingers with claws, crooked nose, swamp water dripping", "grey-green skin, moss, dark rags", 1.7, Z, True),
@@ -47,7 +48,7 @@ MONSTER = [
     ("B", "Windfelder_Greif", "griffin, majestic but fierce griffin with an eagle head and wings and a lion body, brown and golden feathers", "brown and gold feathers, tawny fur", 0, [], False),
     ("B", "Rotsand_Mantikor", "manticore, monster with a lion body, a grotesque human-like face with rows of teeth, bat wings, tail of spikes", "red-brown fur, dark wings", 0, [], False),
     ("B", "Erzwall_Wyvern", "wyvern, two-legged dragon with large leathery wings, venomous stinger tail, dark grey-green scales, sharp head", "dark grey-green scales", 0, [], False),
-    ("B", "Moorgrund_Sumpfhydra", "swamp hydra, monstrous reptile with five long snake heads, dark swamp green scales covered in mud and algae", "dark green scales, mud", 0, [], False),
+    ("B", "Moorgrund_Sumpfhydra", "swamp hydra, huge quadruped reptile monster on four thick legs with FIVE long separate serpent necks rising from its shoulders, each neck ending in its own fanged snake head, five heads fanning out in different directions, dark swamp green scales covered in mud and algae, heavy tail", "dark green scales, mud, algae", 0, [], False),
     ("B", "Schluchtenland_Saebelzahntiger", "sabertooth tiger, huge muscular sabertooth cat with long saber fangs, sandy fur with faint stripes", "sandy fur, ivory fangs", 0, [], False),
     ("B", "Dornenreich_Hoellenhund", "hellhound, large demonic black dog with burning red cracks in its skin, fire dripping from its jaws, spiked spine", "black skin, red-orange fire", 0, [], False),
 ]
