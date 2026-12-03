@@ -53,8 +53,3 @@ MONSTER = [
     ("B", "Dornenreich_Hoellenhund", "hellhound, large demonic black dog with burning red cracks in its skin, fire dripping from its jaws, spiked spine", "black skin, red-orange fire", 0, [], False),
 ]
 
-# Vorschau-IDs der vier Modelle ohne Textur (in Meshy mit "Refine" fertig texturieren):
-# Eichenmark_Schwarzbaer   01a23d26-9916-741b-b99a-87c5287f40ff
-# Kaldrion_Frostwolf       01a23d26-f12c-71e8-bd14-fddad3536318
-# Glutgrat_Glutwolf        01a23d26-f5da-7224-8b3a-b9d406d74be6
-# Dornenreich_Hoellenhund  01a23d2f-b61e-767a-892f-38831cbf20c1
