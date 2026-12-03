@@ -61,6 +61,30 @@ Gerüst als normales Modell.
 - Waffen fehlen bei den Zweibeinern (A-Haltung fürs Gerüst) und kommen als eigene Modelle an einen Hand-Sockel.
 - `dungeon_monster_liste.py` enthält die Beschreibungen, mit denen die Monster erzeugt wurden.
 
+## Monster der offenen Welt (`Offene_Welt/`)
+
+38 Monster aus dem Bestiarium, die außerhalb der Dungeons leben, Rang D bis B. Der Name beginnt mit der
+Region aus dem Bestiarium, z. B. `Kaldrion_Yeti` oder `Rotsand_Mantikor`.
+
+![Monster der offenen Welt](Offene_Welt/_Uebersicht_Welt_Monster.png)
+
+| Rang | Mit Gerüst und Bewegungen | Feste Modelle |
+| --- | --- | --- |
+| D | Schneegoblin, Goblin-Schamane, Strohwächter, Wurzelgnom | Kanalratte, Hauereber, Moorkröte, Aaskrähe, Irrlicht, Glutskorpion, Dünenechse, Räudenhund, Stumpfbeißer, Kürbisgeist |
+| C | Ork-Plünderer, Sumpfvettel, Werratte, Sandmumie, Ascheläufer | Schwarzbär*, Riesenskorpion, Frostwolf*, Glutwolf*, Hornbulle, Moosbär, Kokatrize, Harpyie |
+| B | Werwolf, Yeti, Ork-Kriegsherr, Gespensterritter, Hügelriese | Greif, Mantikor, Wyvern, Sumpfhydra, Säbelzahntiger, Höllenhund* |
+
+\* **Ohne Textur:** Bei Schwarzbär, Frostwolf, Glutwolf und Höllenhund waren die Credits vor dem Texturieren
+aufgebraucht. Die Form ist fertig, die Oberfläche ist grau. In Unreal reicht vorerst ein Material (Fell,
+Glut usw.). Mit neuen Credits lassen sie sich in Meshy fertig texturieren (je etwa 30 Credits), die Vorschau-IDs
+stehen in `welt_monster_liste.py` bzw. im Meshy-Verlauf.
+
+Schon in [grafik/Monster](https://github.com/lirakp/grafik/tree/main/Monster) vorhanden und darum nicht noch
+einmal gebaut: Goblin, Graswolf, Kobold, Moderleiche, Rotkappe (D), Hobgoblin, Gnoll, Echsenkrieger (C),
+Oger, Troll, Grauer Ritter, Dämonensoldat (B).
+
+Import: `Offene_Welt/velmora_monster_import.py` in Unreal ausführen, Ziel ist `/Game/Velmora/Monster_Welt`.
+
 ## Hinweis zum Herunterladen
 
 Die Modelle liegen in Git LFS. Zum Klonen vorher `git lfs install` ausführen.
